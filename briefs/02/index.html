@@ -21,14 +21,22 @@
   <link rel="icon" href="../../logo.png" type="image/png">
   <link rel="stylesheet" href="../../style.css">
   <style>
-    .issue-body { max-width: 54rem; padding-block: 3rem; }
+    .issue-body {
+      max-width: 54rem;
+      padding-block: 3rem;
+      font-size: clamp(1.125rem, 1rem + .35vw, 1.25rem);
+      line-height: 1.8;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
     .issue-body h2 { margin-top: 2.6rem; }
     .issue-body h2:first-child { margin-top: 0; }
     .issue-body h3 { margin-top: 1.9rem; }
     .issue-body li + li { margin-top: .55rem; }
     .issue-figure { margin: 1.2rem 0 .6rem; border: 1px solid var(--rule); background: #fff; }
     .issue-figure img { display: block; width: 100%; height: auto; }
-    .issue-figure + p { font-size: .91rem; color: var(--muted); }
+    .issue-figure + p { font-size: .95em; line-height: 1.65; color: var(--muted); }
+    .issue-body table { font-size: .95em; line-height: 1.65; }
     .ai-note { color: var(--muted); font-size: .9rem; }
   </style>
 </head>
