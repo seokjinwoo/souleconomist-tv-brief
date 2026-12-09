@@ -1,0 +1,18 @@
+﻿year,reference_date,all_households_mean_10k_krw,share_with_loan_pct,wealth_q1_mean_10k_krw,wealth_q2_mean_10k_krw,wealth_q3_mean_10k_krw,wealth_q4_mean_10k_krw,wealth_q5_mean_10k_krw,source_url,source_table
+2010,2010-02-28,454,21.7,,,,,,https://mods.go.kr/boardDownload.es?bid=215&list_no=244662&seq=9,"가계금융조사, 6쪽"
+2011,2011-03-31,625,23.2,,,,,,https://mods.go.kr/boardDownload.es?bid=215&list_no=252135&seq=21,"가계금융조사, 6쪽"
+2012,2012-03-31,593,23.4,702,410,457,584,811,https://mods.go.kr/boardDownload.es?bid=215&list_no=310209&seq=8,"2013년 엑셀 통계표 6, 전년 비교"
+2013,2013-03-31,629,25.2,694,472,505,616,857,https://mods.go.kr/boardDownload.es?bid=215&list_no=332018&seq=3,"2014년 엑셀 통계표 6, 전년 비교"
+2014,2014-03-31,620,24.2,666,428,547,620,840,https://mods.go.kr/boardDownload.es?bid=215&list_no=332018&seq=3,2014년 엑셀 통계표 6
+2015,2015-03-31,642,23.3,683,431,506,660,931,https://mods.go.kr/boardDownload.es?bid=215&list_no=350552&seq=4,2015년 표 3-1·3-2·3-7
+2016,2016-03-31,692,22.9,663,459,599,790,948,https://mods.go.kr/boardDownload.es?bid=215&list_no=358202&seq=27,2016년 표 3-1·3-2 및 순자산 5분위 표
+2017,2017-03-31,678,20.8,613,482,588,693,1013,https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=10048976,"2018년 통계표 6, 2017년 확정치"
+2018,2018-03-31,776,21.1,640,552,700,757,1232,https://mods.go.kr/boardDownload.es?bid=215&list_no=379367&seq=1,"2019년 통계표 6, 전년 비교"
+2019,2019-03-31,786,21.5,651,504,689,810,1274,https://mods.go.kr/boardDownload.es?bid=215&list_no=379367&seq=1,2019년 통계표 6
+2020,2020-03-31,868,22.3,759,568,767,1006,1241,https://mods.go.kr/boardDownload.es?bid=215&list_no=415642&seq=1,"2021년 통계표 6, 전년 비교"
+2021,2021-03-31,966,22.9,822,695,888,1144,1280,https://mods.go.kr/boardDownload.es?bid=215&list_no=422053&seq=5,"2022년 엑셀 통계표 6, 전년 비교"
+2022,2022-03-31,1008,23.0,827,686,855,1210,1461,https://mods.go.kr/boardDownload.es?bid=215&list_no=428364&seq=2,"2023년 통계표 6, 전년 비교"
+2023,2023-03-31,1001,22.0,887,792,998,985,1342,https://mods.go.kr/boardDownload.es?bid=215&list_no=434107&seq=4,"2024년 통계표 6, 전년 비교"
+2024,2024-03-31,946,21.6,836,768,935,925,1265,https://mods.go.kr/boardDownload.es?bid=215&list_no=434107&seq=4,2024년 통계표 6
+2025,2025-03-31,833,19.5,749,719,681,791,1226,https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=10094917,2025년 표 3-8 및 2026년 표 3-1·3-2 전년 비교
+2026,2026-03-31,901,19.5,792,705,859,866,1286,https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11067396,2026년 표 3-1·3-2·3-8
