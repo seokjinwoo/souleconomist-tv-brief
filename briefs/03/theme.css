@@ -4,30 +4,30 @@
   --paper:#f4f3ef;
   --rule:#d7d9da;
   --brand:#175c53;
-  --night:#101a2b;
+  --ivory:#fbf7ed;
   --mint:#a5f1ce;
   --accent:#ffb378;
 }
-.brief03 .masthead { background:var(--night); border-top:4px solid var(--mint); border-bottom:1px solid #344359; }
-.brief03 .brand,.brief03 .header-link { color:#f5f7fa; }
+.brief03 .masthead { background:var(--ivory); border-top:4px solid var(--brand); border-bottom:1px solid #d8ddd6; }
+.brief03 .brand,.brief03 .header-link { color:var(--ink); }
 .brief03 .hero {
-  background:linear-gradient(112deg,#101a2b 55%,#1c3446 100%);
-  color:#f8fafc;
+  background:linear-gradient(112deg,#fbf7ed 53%,#eaf4ee 100%);
+  color:var(--ink);
   border-bottom:4px solid var(--accent);
 }
 .brief03 .hero-grid { padding-block:clamp(3rem,7vw,6.8rem); }
 .brief03 .hero h1 { font-size:clamp(2.8rem,7vw,5.9rem); max-width:11ch; letter-spacing:-.07em; }
-.brief03 .hero .meta { color:var(--mint); }
-.brief03 .hero .deck { color:#e0e8f1; max-width:35rem; }
-.brief03 .hero .ai-note { color:#b9c7d6; font-size:.82rem; }
-.brief03 .hero .primary { background:var(--mint); color:var(--night); border-radius:0; }
+.brief03 .hero .meta { color:var(--brand); }
+.brief03 .hero .deck { color:var(--muted); max-width:35rem; }
+.brief03 .hero .ai-note { color:var(--muted); font-size:.82rem; }
+.brief03 .hero .primary { background:var(--mint); color:var(--ink); border-radius:0; }
 .brief03 .hero .primary:hover { background:#cef8e6; }
-.brief03 .hero .secondary { color:#f5f7fa; }
-.brief03 .figures-card { background:#17283c; border:1px solid #586d81; border-top:4px solid var(--accent); box-shadow:none; }
-.brief03 .figures-card dl div { border-color:#4b6076; padding-block:1rem; }
+.brief03 .hero .secondary { color:var(--ink); }
+.brief03 .figures-card { background:#ffffff; border:1px solid #c8d9d0; border-top:4px solid var(--accent); box-shadow:none; }
+.brief03 .figures-card dl div { border-color:#d8e4dd; padding-block:1rem; }
 .brief03 .figures-card dt { white-space:normal; }
-.brief03 .figures-card dd { color:var(--mint); font-size:clamp(2rem,3.8vw,3.7rem); }
-.brief03 .figures-label { color:#dbe6f1; }
+.brief03 .figures-card dd { color:var(--brand); font-size:clamp(2rem,3.8vw,3.7rem); }
+.brief03 .figures-label { color:var(--muted); }
 .brief03 :focus-visible { outline-color:#d07836; }
 .brief03 .issue-layout { display:grid; grid-template-columns: 13rem minmax(0,1fr); gap:clamp(1.5rem,4vw,4rem); padding-block:3rem 5rem; }
 .brief03 .issue-nav { align-self:start; position:sticky; top:1.2rem; border-top:4px solid var(--ink); }
