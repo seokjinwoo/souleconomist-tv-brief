@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8faf7">
+  <title>시계열 자료와 조사 기준일 | 브리프 3호</title>
+  <link rel="icon" href="../../logo.png" type="image/png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .source-page { max-width: 54rem; padding-block: 2.5rem 4rem; line-height: 1.8; word-break: keep-all; overflow-wrap: anywhere; }
+    .source-page h1 { font-size: clamp(1.75rem, 4vw, 2.75rem); }
+    .source-page section + section { margin-top: 2.5rem; }
+    .source-page li + li { margin-top: .55rem; }
+    .source-page th[scope="row"] { text-align: left; }
+    .source-page td:last-child { white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../"><img src="../../logo.png" width="42" height="42" alt=""><span>영혼의경제학자TV</span></a>
+      <a class="header-link" href="./#endnotes">3호 미주</a>
+    </div>
+  </header>
+  <main class="wrap source-page">
+    <h1>가구 순자산 불평등 시계열</h1>
+    <section id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">시계열 자료와 비교 기준</h2>
+<p>가구 순자산은 가구의 자산에서 부채를 뺀 값이다. d1_pct~d10_pct는 순자산으로 정렬한 가구 10분위별 점유율(%)이다. 지니계수는 가구원 수로 균등화하지 않은 가구 순자산 기준이다. 원표의 반올림 단위를 보존해 분위별 점유율 합계는 100%와 소폭 다를 수 있다.</p>
+<ul>
+<li>A · 2006년 가계자산조사. 5월 말 기준. <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=86478">공표 자료</a>, <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1000228207">점유율</a>, <a href="https://www.nabo.go.kr/board/file/down.do?fid=11679#page=35">지니계수</a>.</li>
+<li>B · 2010년 가계금융조사. 2월 말 기준. <a href="https://mods.go.kr/board.es?act=view&amp;bid=215&amp;list_no=244662&amp;mid=a10301040300">점유율</a>, <a href="https://www.nabo.go.kr/board/file/down.do?fid=11679#page=35">지니계수</a>.</li>
+<li>C · 2011년 가계금융조사. 3월 말 기준. <a href="https://mods.go.kr/boardDownload.es?bid=215&amp;list_no=269308&amp;seq=8#page=12">2012년 가계금융복지조사 결과의 전년 비교표</a>.</li>
+<li>D · 2012~2024년 가계금융복지조사. 3월 말 기준. <a href="https://www.nars.go.kr/report/view.do?brdSeq=48629&amp;cmsCode=CM0073">국회입법조사처 《한국사회 불평등의 현주소》 표 IV-13</a>. 2012년 상위 10% 점유율은 이 표와 2012년 최초 보도자료에서 46.2%이며, <a href="https://www.kostat.go.kr/boardDownload.es?bid=11918&amp;list_no=403236&amp;seq=1#page=2">2021년 통계포커스</a>에는 46.1%로 수록됐다. CSV에는 전자를 사용했다.</li>
+<li>E · 2025~2026년 가계금융복지조사. 3월 말 기준. <a href="https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&amp;nttId=11067396">2026년 가계금융복지조사 결과 표 1-3</a>. 2025년에는 같은 표의 전년 비교값을 사용했다.</li>
+</ul>
+<p>연속 시계열은 2012~2026년이다. 2010~2011년은 전신 조사로 표시하며, 2006년은 별도 조사 관측점이다. 2007~2009년은 보간하지 않았다. 2006년과 2010년의 빈 분위별 점유율은 이 파일의 수록 범위 밖이다.</p>
+      <p><a href="./#note-2">미주 2로 돌아가기</a></p>
+    </section>
+    <section id="reference-dates" aria-labelledby="dates-title">
+      <h2 id="dates-title">연도별 조사 기준일</h2>
+      <div class="table-wrap">
+        <table aria-labelledby="dates-title">
+          <thead><tr><th scope="col">연도</th><th scope="col">조사</th><th scope="col">기준일</th></tr></thead>
+          <tbody>
+<tr><th scope="row">2006</th><td>가계자산조사</td><td>2006-05-31</td></tr>
+<tr><th scope="row">2010</th><td>가계금융조사</td><td>2010-02-28</td></tr>
+<tr><th scope="row">2011</th><td>가계금융조사</td><td>2011-03-31</td></tr>
+<tr><th scope="row">2012</th><td>가계금융복지조사</td><td>2012-03-31</td></tr>
+<tr><th scope="row">2013</th><td>가계금융복지조사</td><td>2013-03-31</td></tr>
+<tr><th scope="row">2014</th><td>가계금융복지조사</td><td>2014-03-31</td></tr>
+<tr><th scope="row">2015</th><td>가계금융복지조사</td><td>2015-03-31</td></tr>
+<tr><th scope="row">2016</th><td>가계금융복지조사</td><td>2016-03-31</td></tr>
+<tr><th scope="row">2017</th><td>가계금융복지조사</td><td>2017-03-31</td></tr>
+<tr><th scope="row">2018</th><td>가계금융복지조사</td><td>2018-03-31</td></tr>
+<tr><th scope="row">2019</th><td>가계금융복지조사</td><td>2019-03-31</td></tr>
+<tr><th scope="row">2020</th><td>가계금융복지조사</td><td>2020-03-31</td></tr>
+<tr><th scope="row">2021</th><td>가계금융복지조사</td><td>2021-03-31</td></tr>
+<tr><th scope="row">2022</th><td>가계금융복지조사</td><td>2022-03-31</td></tr>
+<tr><th scope="row">2023</th><td>가계금융복지조사</td><td>2023-03-31</td></tr>
+<tr><th scope="row">2024</th><td>가계금융복지조사</td><td>2024-03-31</td></tr>
+<tr><th scope="row">2025</th><td>가계금융복지조사</td><td>2025-03-31</td></tr>
+<tr><th scope="row">2026</th><td>가계금융복지조사</td><td>2026-03-31</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a href="./net_wealth_inequality_2006_2026.csv" download>시계열 CSV 다운로드</a> · <a href="./#note-3">미주 3으로 돌아가기</a></p>
+    </section>
+  </main>
+</body>
+</html>
