@@ -56,7 +56,7 @@
 
 .brief04 .issue-figure a { display: block; }
 .brief04 .display-math { margin: 1rem 0; text-align: center; }
-.brief04 .display-math svg { height: 2.3rem; width: auto; max-width: 100%; }
+.brief04 .display-math svg { height: 1.5rem; width: auto; max-width: 100%; }
 .brief04 .definition-box { margin: 1.5rem 0 0; padding: .85rem 1.15rem; border-left: 3px solid #15615f; background: #edf4ef; }
 .brief04 .definition-box h3 { margin: 0 0 .65rem; font-size: 1.1rem; }
 .brief04 .definition-box ul { padding-left: 1.2em; }
