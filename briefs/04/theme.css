@@ -1,0 +1,60 @@
+.brief04 .ai-note { color: var(--muted); font-size: .9rem; }
+
+.brief04 .issue-layout {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 54rem);
+  gap: clamp(1.25rem, 3vw, 3rem);
+  justify-content: center;
+  padding-block: 3rem 5rem;
+}
+.brief04 .issue-nav { align-self: start; position: sticky; top: 1.2rem; border-top: 3px solid var(--brand); }
+.brief04 .issue-nav p { margin: .8rem 0; color: var(--brand); font-weight: 800; }
+.brief04 .issue-nav ol { list-style: none; padding: 0; margin: 0; }
+.brief04 .issue-nav a {
+  display: flex;
+  gap: .6rem;
+  padding: .56rem 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+  font-size: .88rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.brief04 .issue-nav a:hover { text-decoration: underline; }
+.brief04 .issue-nav a span { color: var(--brand); font-weight: 800; font-variant-numeric: tabular-nums; }
+.brief04 .issue-body {
+  min-width: 0;
+  font-size: clamp(1.125rem, 1rem + .35vw, 1.25rem);
+  line-height: 1.8;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.brief04 .issue-section + .issue-section { margin-top: 2.6rem; }
+.brief04 .issue-section h2 { scroll-margin-top: 1rem; }
+.brief04 .issue-section h2 .figure-number { margin-inline-end: .5em; color: var(--brand); font-size: .65em; }
+.brief04 .issue-summary ul { padding-inline-start: 1.3em; }
+.brief04 .issue-summary li + li { margin-top: .55rem; }
+.brief04 .issue-figure { margin: 1.2rem 0 .6rem; border: 1px solid var(--rule); background: #fff; }
+.brief04 .issue-figure img { display: block; width: 100%; height: auto; }
+.brief04 .issue-figure + p { color: var(--muted); font-size: .95em; line-height: 1.65; }
+
+.brief04 [role="doc-noteref"] { margin-inline-start: .2em; }
+.brief04 .endnotes { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9em; }
+.brief04 .endnotes h2 { color: var(--ink); }
+.brief04 .endnotes ol { padding-inline-start: 1.5em; }
+.brief04 .endnotes li + li { margin-top: .5em; }
+.brief04 .endnotes li:target { background: #e5eee8; }
+
+@media (max-width: 52rem), (max-height: 34rem) {
+  .brief04 .issue-layout { display: block; padding-block: 1.6rem 3rem; max-width: 54rem; }
+  .brief04 .issue-nav { position: static; margin-bottom: 2rem; }
+  .brief04 .issue-nav ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; }
+}
+@media (max-width: 30rem) {
+  .brief04 .issue-nav ol { grid-template-columns: 1fr; }
+}
+
+.brief04 .definition-box { margin: 1.5rem 0 0; padding: .85rem 1.15rem; border-left: 3px solid #15615f; background: #edf4ef; }
+.brief04 .definition-box h3 { margin: 0 0 .65rem; font-size: 1.1rem; }
+.brief04 .definition-box ul { padding-left: 1.2em; }
+.brief04 .definition-box p:last-child { margin-bottom: 0; }

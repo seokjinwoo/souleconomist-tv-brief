@@ -1,0 +1,9 @@
+measure,year,sex,rate
+graduate_employment,2016,male,70.8
+graduate_employment,2016,female,69.3
+graduate_employment,2026,male,68.4
+graduate_employment,2026,female,69.5
+quit_conditions,2016,male,50.4
+quit_conditions,2016,female,47.2
+quit_conditions,2026,male,42.2
+quit_conditions,2026,female,46.2
