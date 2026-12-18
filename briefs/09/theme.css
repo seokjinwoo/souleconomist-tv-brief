@@ -118,12 +118,37 @@
 .brief09 .issue-body :is(h2,h3,p,li){overflow-wrap:anywhere;word-break:keep-all}
 .brief09 .issue-body [id]{scroll-margin-top:6rem}
 
-.brief09 .figures-card .cover-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:0}
-.brief09 .cover-cards div{min-width:0;padding:0;border:0}
-.brief09 .cover-cards div dt{font-size:.96rem;word-break:keep-all}
-.brief09 .figures-card .cover-cards div:first-child dd{color:#a24428}
-.brief09 .figures-card .cover-cards div:nth-child(2) dd{color:#00766b}
-.brief09 .figures-card .cover-cards div:last-child{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;background:#18394c;padding:.75rem 1rem}
-.brief09 .figures-card .cover-cards div:last-child :is(dt,dd){color:white;margin:0}
-.brief09 .figures-card .cover-cards div:last-child dd{font-size:1.6rem}
-.brief09 .cover-cards small{font-size:1rem}
+.brief09 .hero-grid > * {min-width:0;overflow-wrap:anywhere}
+.brief09 .hero-grid {grid-template-columns:minmax(0,1.4fr) minmax(21rem,1fr)}
+.brief09 .figures-card {width:100%;padding:clamp(1rem,2vw,1.65rem)}
+.brief09 .figures-label {word-break:keep-all;line-height:1.55}
+.brief09 .figures-card .cover-cards {display:block;margin:.75rem 0 0}
+.brief09 .figures-card .cover-cards > div {
+ display:flex;flex-wrap:wrap;gap:.3rem .85rem;align-items:center;
+ justify-content:space-between;padding:.9rem 0;border:0;border-top:1px solid var(--rule)
+}
+.brief09 .figures-card .cover-cards dt {
+ white-space:normal;word-break:keep-all;overflow-wrap:anywhere;
+ line-height:1.5;font-size:1rem;min-width:0;flex:1 1 9rem
+}
+.brief09 .figures-card .cover-cards dd {
+ margin:0 0 0 auto;font-size:clamp(1.55rem,2.55vw,2rem);
+ line-height:1.25;white-space:nowrap;flex:0 0 auto;text-align:right
+}
+.brief09 .cover-cards small {font-size:1rem;margin-left:.1em}
+.brief09 .figures-card .cover-cards div:first-child dd {color:#a24428}
+.brief09 .figures-card .cover-cards div:nth-child(2) dd {color:#00766b}
+.brief09 .figures-card .cover-cards div:last-child {background:#18394c;padding:.85rem 1rem;border:0}
+.brief09 .figures-card .cover-cards div:last-child :is(dt,dd) {color:white}
+@media(max-width:56rem){
+ .brief09 .hero-grid {grid-template-columns:minmax(0,1fr);gap:1.5rem;padding-block:2rem}
+ .brief09 .hero-grid .ai-note {margin-bottom:0}
+ .brief09 .issue-layout {display:block}
+ .brief09 .issue-nav {position:static;margin-bottom:2rem;max-height:none}
+}
+@media(max-width:26rem){
+ .brief09 .header-inner {flex-wrap:wrap;gap:.5rem}
+ .brief09 .figures-card .cover-cards dt {font-size:.93rem;flex-basis:8rem}
+ .brief09 .figures-card .cover-cards div:last-child {padding:.75rem}
+ .brief09 .figures-card .cover-cards dd {font-size:1.45rem}
+}
