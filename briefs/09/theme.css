@@ -117,3 +117,13 @@
 .brief09 .issue-body h3{margin:1.7em 0 .6em;color:#145957}
 .brief09 .issue-body :is(h2,h3,p,li){overflow-wrap:anywhere;word-break:keep-all}
 .brief09 .issue-body [id]{scroll-margin-top:6rem}
+
+.brief09 .figures-card .cover-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:0}
+.brief09 .cover-cards div{min-width:0;padding:0;border:0}
+.brief09 .cover-cards div dt{font-size:.96rem;word-break:keep-all}
+.brief09 .figures-card .cover-cards div:first-child dd{color:#a24428}
+.brief09 .figures-card .cover-cards div:nth-child(2) dd{color:#00766b}
+.brief09 .figures-card .cover-cards div:last-child{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;background:#18394c;padding:.75rem 1rem}
+.brief09 .figures-card .cover-cards div:last-child :is(dt,dd){color:white;margin:0}
+.brief09 .figures-card .cover-cards div:last-child dd{font-size:1.6rem}
+.brief09 .cover-cards small{font-size:1rem}
