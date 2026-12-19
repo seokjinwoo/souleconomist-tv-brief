@@ -164,3 +164,4 @@
 .brief10 .issue-section>p:has(>strong:first-child){margin-top:1.35em}
 .brief10 .issue-body .scroll:has(table tr:nth-child(16)) table{min-width:42rem}
 .brief10 .cover-cards dd{white-space:nowrap}
+.brief10 [aria-labelledby="sec11"] tbody tr:last-child td{background:#e4f2ef;color:#005952;border-top:2px solid #006962}
