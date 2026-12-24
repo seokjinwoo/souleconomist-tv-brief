@@ -188,15 +188,15 @@ img{max-height:95mm;object-fit:contain}#original6 img{max-height:145mm}#part3 im
 <p>최근 5년 모두 27세에는 순유입, 29세에는 순유출이었다. 그 사이인 28세는 해마다 방향이 달랐다. 이 표에서 읽을 수 있는 것은 연령별 이동의 차이다. 개인이 서울에 머문 기간이나 이사한 이유는 알 수 없다.</p>
 </section><section class="sheet" id="part3"><h2>3. 서울과 오가는 길은 얼마나 다른가</h2>
 <p class="caption"><strong>그림 3. 다른 시도에서 서울로 온 20대의 출발지, 2025년(명)</strong> <sup><a href="#n3">3</a></sup></p>
-<section aria-label="서울을 오가는 두 방향의 이동" class="widget" hidden="" id="w3" role="group"></section><details class="original" open=""><summary>그림 3 원본 보기</summary><p id="original3"><img alt="그림 3　다른 시도에서 서울로 온 20대의 출발지, 2025년(명)" loading="lazy" src="figure-3.png"/></p></details>
-<p>그림 3 원본과 그림 4에서 같은 굵기의 띠는 같은 인원이다. 2025년 서울로 전입한 20대 157,927명 중 경기에서 온 사람이 66,099명으로 가장 많았다. 반대 방향으로도 60,818명이 이동했다. 두 방향의 차이는 5,281명이다. 서울은 나머지 15개 시도와의 이동에서도 모두 20대 순유입을 기록했다.</p>
+<p id="original3"><a href="figure-3.png" title="그림 3 크게 보기"><img alt="2025년 서울로 전입한 20대 157,927명의 출발지. 경기 66,099명, 인천 11,747명, 부산 8,811명, 충남 7,853명, 경남 7,587명, 대구 7,327명, 나머지 10개 시도 48,503명." loading="eager" src="figure-3.png"/></a></p>
+<p>그림 3과 4에서 띠가 굵을수록 이동한 사람이 많다. 두 그림에서 같은 굵기는 같은 인원을 뜻한다. 2025년 서울로 전입한 20대 157,927명 중 경기에서 온 사람이 66,099명으로 가장 많았다. 반대 방향으로도 60,818명이 이동했다. 두 방향의 차이는 5,281명이다. 서울은 나머지 15개 시도와의 이동에서도 모두 20대 순유입을 기록했다.</p>
 <p class="caption"><strong>그림 4. 서울을 떠난 30대의 도착지, 2025년(명)</strong> <sup><a href="#n3">3</a></sup></p>
-<p id="original4"><img alt="그림 4　서울을 떠난 30대의 도착지, 2025년(명)" loading="lazy" src="figure-4.png"/></p>
+<p id="original4"><a href="figure-4.png" title="그림 4 크게 보기"><img alt="그림 4　서울을 떠난 30대의 도착지, 2025년(명)" loading="lazy" src="figure-4.png"/></a></p>
 <p>서울을 떠난 30대 113,941명 가운데 85,181명(74.8%)이 경기·인천으로 갔다. 두 지역에서 서울로 온 30대 67,230명을 빼면 17,951명이 남는다. 이는 서울의 30대 순유출 18,730명의 95.8%다.</p>
 <blockquote>
 <p>두 비율의 분모가 다르다. 74.8%는 전출자 전체에서 두 지역으로 간 사람의 비율이다. 95.8%는 반대 방향의 이동까지 뺀 뒤 두 지역이 순유출에서 차지한 몫이다.</p>
 </blockquote>
-</section><section class="sheet" id="part4"><h2>4. 직업과 교육으로 들어오고, 주택과 가족으로 떠났다</h2>
+<section aria-label="서울을 오가는 두 방향의 이동" class="widget" hidden="" id="w3" role="group"></section></section><section class="sheet" id="part4"><h2>4. 직업과 교육으로 들어오고, 주택과 가족으로 떠났다</h2>
 <p>서울을 오가는 사람들이 전입신고서에 적은 사유를 살펴봤다. 2025년 직업을 이유로 다른 시도에서 서울로 온 사람은 149,837명, 서울에서 다른 시도로 간 사람은 103,987명이었다. 직업에 따른 순유입은 45,850명으로 일곱 가지 사유 중 가장 컸다.</p>
 <p class="caption"><strong>그림 5. 전입 사유별 서울 전입·전출과 순이동, 2025년 전 연령</strong> <sup><a href="#n4">4</a></sup></p>
 <p id="original5"><img alt="그림 5　전입 사유별 서울 전입·전출과 순이동, 2025년 전 연령" loading="lazy" src="figure-5.png"/></p>
@@ -345,7 +345,7 @@ function mark(id,i){document.querySelectorAll('#'+id+' button').forEach((b,j)=>b
 function bind(id,fn){$('#'+id).onclick=e=>{if(e.target.matches('button'))fn(+e.target.dataset.i)}}
 function nums(items){return items.map(([k,v,c])=>`<div>${k}<strong style="color:${c||K}">${v}</strong></div>`).join('')}
 function activate(n,setup){
- try{setup();$('#w'+n).hidden=false;$('#w'+n).insertAdjacentHTML('afterbegin','<div class=eyebrow>'+({2:'서울 15~44세　/　2021~2025년',3:'서울과 다른 16개 시도　/　2025년',6:'서울 25개 자치구　/　2025년'})[n]+'</div>');$('#w'+n+' + details').open=false}
+ try{setup();$('#w'+n).hidden=false;$('#w'+n).insertAdjacentHTML('afterbegin','<div class=eyebrow>'+({2:'서울 15~44세　/　2021~2025년',3:'서울과 다른 16개 시도　/　2025년',6:'서울 25개 자치구　/　2025년'})[n]+'</div>');if(n!==3)$('#w'+n+' + details').open=false}
  catch(e){console.error(e)}
 }
 activate(2,()=>{
@@ -402,7 +402,7 @@ activate(3,()=>{
    const btn=rank.children[j];btn.textContent=n.replace(/특별자치도|광역시|특별자치시/,'')+' '+signed(value(n));btn.setAttribute('aria-pressed',subset.includes(n));btn.style.setProperty('--bar',100*Math.abs(value(n))/Math.max(...names.map(k=>Math.abs(value(k))))+'%');btn.style.setProperty('--tone',color(value(n)));btn.onclick=()=>{sel.value=n;draw()}
   })
  }
- const caption=$("#w3").previousElementSibling.querySelector("strong");caption.innerHTML="<span class=webTitle>그림 3·4. 서울과 다른 시도 사이의 20대·30대 이동, 2025년</span><span class=paperTitle>"+caption.textContent+"</span>";sel.onchange=draw;bind('gen',j=>{i=j;draw()});draw()
+ sel.onchange=draw;bind('gen',j=>{i=j;draw()});draw()
 });
 activate(6,()=>{
  const names=Object.keys(D.geo),ages=['20대','30대','20~24세','25~29세','30~34세','35~39세'];let i=0;
